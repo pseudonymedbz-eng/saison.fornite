@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>NOUVELLE SAISON FORTNITE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+
+    /* Vidéo de fond */
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.75);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 48px;
+      color: #00e5ff;
+      text-shadow: 0 0 20px #00e5ff;
+    }
+
+    .fortnite-image {
+      display: block;
+      margin: 30px auto;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 25px;
+      box-shadow: 0 0 30px #00e5ff;
+    }
+
+    #musicBtn {
+      display: block;
+      margin: 20px auto;
+      background: linear-gradient(45deg, #ff9800, #ff5722);
+      border: none;
+      padding: 18px 35px;
+      font-size: 20px;
+      border-radius: 50px;
+      cursor: pointer;
+      color: white;
+      box-shadow: 0 0 20px #ff5722;
+      transition: transform 0.2s;
+    }
+
+    #musicBtn:hover {
+      transform: scale(1.05);
+    }
+
+    .fortnite-text {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: rgba(0,0,0,0.8);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px #00e5ff;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Vidéo de fond -->
+<video class="video-bg" autoplay muted loop>
+  <source src="https://cdn.coverr.co/videos/coverr-futuristic-city-1576/1080p.mp4" type="video/mp4">
+</video>
+
+<div class="overlay">
+
+  <h1>🔥 NOUVELLE SAISON DE FORTNITE 🔥</h1>
+
+  <!-- Image Fortnite -->
+  <img class="fortnite-image" src="https://imgs.search.brave.com/bBUEdildaY55DxK5CHT-_OQru0quB6nTCYQLnLpU-28/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcm9n/YW1lZ3VpZGVzLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NS8wNy9TdGVhbC1h/LUJyYWlucm90LUZv/cnRuaXRlLU9mZmlj/aWFsLUltYWdlLmpw/Zz9maXQ9OTAwLDUw/Ng" alt="Fortnite Saison">
+
+  <!-- Bouton musique -->
+  <button id="musicBtn">🎵 Activer la musique Fortnite</button>
+
+  <!-- Musique -->
+  <audio id="bgMusic" src="https://www.myinstants.com/media/sounds/fortnite-default-dance.mp3" loop></audio>
+
+  <!-- Texte explicatif -->
+  <div class="fortnite-text">
+    <p>
+      La nouvelle saison de Fortnite marque un tournant spectaculaire dans l'univers du jeu. Epic Games propose une expérience totalement renouvelée avec une carte profondément modifiée, des environnements futuristes, des zones secrètes et des lieux interactifs qui transforment chaque partie en une aventure unique et stratégique. L’atmosphère immersive plonge directement les joueurs dans un scénario intense et dynamique.
+    </p>
+
+    <p>
+      Cette saison introduit un Battle Pass entièrement repensé, rempli de skins exclusifs, d’emotes épiques et de récompenses inédites. Chaque palier débloqué apporte une sensation de progression et permet aux joueurs de personnaliser leur style de combat. De nouvelles armes et capacités spéciales viennent enrichir le gameplay et exigent une adaptation constante face aux adversaires.
+    </p>
+
+    <p>
+      Fortnite renforce également son aspect communautaire avec des événements en direct impressionnants, des défis collaboratifs et des modes temporaires innovants. Chaque semaine réserve son lot de surprises et de rebondissements, rendant l'expérience toujours plus intense et passionnante.
+    </p>
+
+    <p>
+      Que tu sois un joueur confirmé ou un nouveau venu, cette saison te promet des heures de divertissement, de suspense et d'adrénaline. Prépare-toi à vivre une aventure épique où chaque combat te rapproche un peu plus du Victory Royale.
+    </p>
+  </div>
+
+</div>
+
+<script>
+const music = document.getElementById("bgMusic");
+const btn = document.getElementById("musicBtn");
+
+btn.addEventListener("click", () => {
+  if (music.paused) {
+    music.play();
+    btn.textContent = "🔊 Musique en cours (clique pour arrêter)";
+  } else {
+    music.pause();
+    btn.textContent = "🎵 Activer la musique Fortnite";
+  }
+});
+</script>
+
+</body>
+</html>
+
+
