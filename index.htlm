@@ -1,121 +1,109 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <title>NOUVELLE SAISON FORTNITE</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- SECTION FORTNITE COMPLETE -->
+<section class="fortnite-full">
 
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: black;
-      color: white;
-    }
+  <!-- Vidéo de fond -->
+  <video autoplay muted loop class="video-bg">
+    <source src="https://cdn.coverr.co/videos/coverr-futuristic-city-1576/1080p.mp4" type="video/mp4">
+  </video>
 
-    /* Vidéo de fond */
-    .video-bg {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: -2;
-    }
+  <!-- Contenu -->
+  <div class="fortnite-content">
 
-    .overlay {
-      background: rgba(0, 0, 0, 0.75);
-      min-height: 100vh;
-      padding: 40px 20px;
-    }
+    <h1>🔥 NOUVELLE SAISON DE FORTNITE 🔥</h1>
 
-    h1 {
-      text-align: center;
-      font-size: 48px;
-      color: #00e5ff;
-      text-shadow: 0 0 20px #00e5ff;
-    }
+    <!-- Image -->
+    <img class="fortnite-image" src="https://imgs.search.brave.com/bBUEdildaY55DxK5CHT-_OQru0quB6nTCYQLnLpU-28/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcm9n/YW1lZ3VpZGVzLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NS8wNy9TdGVhbC1h/LUJyYWlucm90LUZv/cnRuaXRlLU9mZmlj/aWFsLUltYWdlLmpw/Zz9maXQ9OTAwLDUw/Ng" alt="Fortnite Saison">
 
-    .fortnite-image {
-      display: block;
-      margin: 30px auto;
-      width: 90%;
-      max-width: 900px;
-      border-radius: 25px;
-      box-shadow: 0 0 30px #00e5ff;
-    }
+    <!-- Bouton musique -->
+    <button id="musicBtn">🎵 Activer la musique Fortnite</button>
 
-    #musicBtn {
-      display: block;
-      margin: 20px auto;
-      background: linear-gradient(45deg, #ff9800, #ff5722);
-      border: none;
-      padding: 18px 35px;
-      font-size: 20px;
-      border-radius: 50px;
-      cursor: pointer;
-      color: white;
-      box-shadow: 0 0 20px #ff5722;
-      transition: transform 0.2s;
-    }
+    <!-- Musique en boucle -->
+    <audio id="bgMusic" src="https://www.myinstants.com/media/sounds/fortnite-default-dance.mp3" loop></audio>
 
-    #musicBtn:hover {
-      transform: scale(1.05);
-    }
+    <!-- Paragraphes explicatifs -->
+    <div class="fortnite-text">
+      <p>
+        La nouvelle saison de Fortnite représente une évolution spectaculaire dans l'univers du jeu, apportant une multitude d’innovations qui transforment radicalement l’expérience des joueurs. Cette mise à jour majeure introduit une toute nouvelle map, enrichie de zones secrètes, de paysages futuristes et de structures interactives offrant un terrain de jeu plus stratégique que jamais. Chaque recoin de l’île a été pensé pour favoriser l’exploration, la tactique et l’intensité des combats.
+      </p>
 
-    .fortnite-text {
-      max-width: 1000px;
-      margin: 40px auto;
-      background: rgba(0,0,0,0.8);
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 0 25px #00e5ff;
-      line-height: 1.8;
-      font-size: 18px;
-    }
-  </style>
-</head>
-<body>
+      <p>
+        Cette saison propose également un Battle Pass entièrement repensé, avec des skins exclusifs, des emotes inédites et des objets cosmétiques au design impressionnant. Les joueurs peuvent débloquer des récompenses uniques en progressant à travers différents niveaux, renforçant ainsi leur identité et leur style dans l’arène. Les nouvelles armes, capacités spéciales et gadgets révolutionnaires obligent chacun à adapter ses stratégies pour dominer ses adversaires.
+      </p>
 
-<!-- Vidéo de fond -->
-<video class="video-bg" autoplay muted loop>
-  <source src="https://cdn.coverr.co/videos/coverr-futuristic-city-1576/1080p.mp4" type="video/mp4">
-</video>
+      <p>
+        Fortnite ne se limite pas au combat, cette saison met aussi l’accent sur la narration et l’immersion. Des événements en direct, des missions scénarisées et des défis communautaires plongent les joueurs dans une aventure évolutive où chaque semaine apporte son lot de surprises. L'interaction entre les joueurs, les modes temporaires et les compétitions renforcent l’aspect social et compétitif du jeu.
+      </p>
 
-<div class="overlay">
+      <p>
+        Que tu sois un vétéran expérimenté ou un nouveau joueur découvrant l’univers de Fortnite, cette nouvelle saison garantit une expérience palpitante, riche en action, en stratégie et en moments mémorables. Prépare-toi à plonger dans un monde où chaque décision peut changer le cours de la partie et te rapprocher du Victory Royale.
+      </p>
+    </div>
 
-  <h1>🔥 NOUVELLE SAISON DE FORTNITE 🔥</h1>
-
-  <!-- Image Fortnite -->
-  <img class="fortnite-image" src="https://imgs.search.brave.com/bBUEdildaY55DxK5CHT-_OQru0quB6nTCYQLnLpU-28/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcm9n/YW1lZ3VpZGVzLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NS8wNy9TdGVhbC1h/LUJyYWlucm90LUZv/cnRuaXRlLU9mZmlj/aWFsLUltYWdlLmpw/Zz9maXQ9OTAwLDUw/Ng" alt="Fortnite Saison">
-
-  <!-- Bouton musique -->
-  <button id="musicBtn">🎵 Activer la musique Fortnite</button>
-
-  <!-- Musique -->
-  <audio id="bgMusic" src="https://www.myinstants.com/media/sounds/fortnite-default-dance.mp3" loop></audio>
-
-  <!-- Texte explicatif -->
-  <div class="fortnite-text">
-    <p>
-      La nouvelle saison de Fortnite marque un tournant spectaculaire dans l'univers du jeu. Epic Games propose une expérience totalement renouvelée avec une carte profondément modifiée, des environnements futuristes, des zones secrètes et des lieux interactifs qui transforment chaque partie en une aventure unique et stratégique. L’atmosphère immersive plonge directement les joueurs dans un scénario intense et dynamique.
-    </p>
-
-    <p>
-      Cette saison introduit un Battle Pass entièrement repensé, rempli de skins exclusifs, d’emotes épiques et de récompenses inédites. Chaque palier débloqué apporte une sensation de progression et permet aux joueurs de personnaliser leur style de combat. De nouvelles armes et capacités spéciales viennent enrichir le gameplay et exigent une adaptation constante face aux adversaires.
-    </p>
-
-    <p>
-      Fortnite renforce également son aspect communautaire avec des événements en direct impressionnants, des défis collaboratifs et des modes temporaires innovants. Chaque semaine réserve son lot de surprises et de rebondissements, rendant l'expérience toujours plus intense et passionnante.
-    </p>
-
-    <p>
-      Que tu sois un joueur confirmé ou un nouveau venu, cette saison te promet des heures de divertissement, de suspense et d'adrénaline. Prépare-toi à vivre une aventure épique où chaque combat te rapproche un peu plus du Victory Royale.
-    </p>
   </div>
+</section>
 
-</div>
+<style>
+.fortnite-full {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.video-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.fortnite-content {
+  background: rgba(0,0,0,0.75);
+  padding: 40px;
+  text-align: center;
+}
+
+.fortnite-content h1 {
+  color: #00e5ff;
+  font-size: 42px;
+  text-shadow: 0 0 20px #00e5ff;
+  margin-bottom: 20px;
+}
+
+.fortnite-image {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 20px;
+  margin: 20px 0;
+  box-shadow: 0 0 25px #00e5ff;
+}
+
+#musicBtn {
+  background: linear-gradient(45deg, #ff9800, #ff5722);
+  border: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 40px;
+  cursor: pointer;
+  color: #fff;
+  margin-top: 20px;
+  box-shadow: 0 0 20px #ff5722;
+}
+
+.fortnite-text {
+  margin-top: 40px;
+  text-align: left;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 18px;
+  line-height: 1.8;
+}
+</style>
 
 <script>
 const music = document.getElementById("bgMusic");
@@ -131,8 +119,3 @@ btn.addEventListener("click", () => {
   }
 });
 </script>
-
-</body>
-</html>
-
-
